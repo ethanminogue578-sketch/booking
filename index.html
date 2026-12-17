@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Room booking | Access Creative College</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="#/">Room booking <small>Access Creative College</small></a>
+    <nav aria-label="Main">
+      <a href="#/" data-nav="rooms">Rooms</a>
+      <a href="#/bookings" data-nav="bookings">My bookings</a>
+      <a href="#/account" data-nav="account" id="account-link">Sign in</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1"><p class="empty">Loading rooms…</p></main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/time.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
